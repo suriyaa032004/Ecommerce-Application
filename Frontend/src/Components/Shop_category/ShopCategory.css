@@ -1,0 +1,44 @@
+.banner{
+    display: block;
+    width: 90%;
+    margin-left: 120px;
+}
+.shop-item-index{
+    display: flex;
+    margin: 0px 170px;
+    margin-bottom: 60px;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+    font-weight: 500;
+}
+.shop-item-index span{
+    font-size: 25px;
+    font-weight: 700;
+}
+.shop-sort{
+    padding: 10px 20px;
+    border-radius: 40px;
+    border: 1px solid grey;
+}
+.shop-products{
+    display: grid;
+    margin: 0px 50px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+.loadmore{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    margin:50px auto;
+    width: 150px;
+    height: 55px;
+    border-radius: 75px;
+    background: lightgray;
+    color: black;
+    font-size: 24px;
+    font-weight: 600px;
+    padding-left:15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

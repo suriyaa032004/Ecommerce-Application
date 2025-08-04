@@ -1,0 +1,68 @@
+.product-img-small{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.product-img-small img{
+    width: 150px;
+    height: 120px;
+    margin: 10px;
+}
+.product-left{
+    display: flex;
+    gap: 40px;
+}
+.product{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    margin-bottom: -30px;
+    gap: 40px;
+}
+.content{
+    display: flex;
+    gap: 20px;
+}
+.product-right{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.product-prices{
+    display: flex;
+    gap: 8px;
+}
+.old{
+    text-decoration: line-through;
+    color: red;
+}
+.sizes{
+    display: flex;
+    gap: 15px;
+}
+.size{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 30px;
+    border: 1px solid #ebebeb;
+    cursor: pointer;
+}
+.addcart button{
+    width: 200px;
+    height: 35px;
+    font-size: 20px;
+    color: white;
+    background-color: red;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.addcart button:hover{
+    width: 220px;
+    height: 38px;
+    transition: 0.3s ease-out;
+}

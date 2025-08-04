@@ -1,0 +1,32 @@
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.footer-icon{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.footer-icon p{
+    font-size: 40px;
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.footer-links{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.footer-links li{
+    cursor: pointer;
+}
+.social-icons{
+    display: flex;
+    gap: 20px;
+}
+.icon{
+    cursor: pointer;
+}

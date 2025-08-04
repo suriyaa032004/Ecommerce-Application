@@ -1,0 +1,47 @@
+.offers{
+    display: flex;
+    height: 45vh;
+    margin: auto;
+    padding: 0px 180px;
+    background: linear-gradient(pink,white);
+}
+.offers-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.offers-left h1{
+    font-size: 40px;
+    font-weight: 700px;
+    gap:8px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 15px;
+
+}
+.offers-left p{
+    font-size: 22px;
+    font-weight: 500px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.offers-left button{
+    margin-top: 30px;
+    width: 250px;
+    height: 45px;
+    border-radius: 40px;
+    background: red;
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+    border: none;
+}
+.offers-left button:hover{
+    background: gray;
+    transition: 0.3s;
+}
+.offers-right img{
+    padding-left: 200px;
+    height: 250px;
+
+}

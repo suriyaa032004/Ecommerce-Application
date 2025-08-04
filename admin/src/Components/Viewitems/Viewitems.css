@@ -1,0 +1,31 @@
+.prodimg{
+    width: 100px;
+}
+.viewitems{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 50px;
+    margin: 30px;
+    width: 100%;
+    height: 740px;
+    background: white;
+    border-radius: 6px;
+}
+.products-format{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr 1fr 1fr 1fr;
+    gap: 50px;
+    margin-top: 30px;
+}
+.list-allproducts{
+    overflow-y: scroll;
+}
+.products-format p{
+    text-align: center;
+}
+.cross{
+    margin-top: 18px;
+    padding-left: 20px;
+    cursor: pointer;
+}
